@@ -13,31 +13,31 @@
 
 ## 🔗 Github Trophies
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=vishalmet&theme=darkhub">
+<img src="https://github-profile-trophy.vercel.app/?username=oxvishall&theme=darkhub">
 </p>
 
 <br />
 
 ## 🔗 Know more about me 
-[![Portfolio](https://img.shields.io/badge/Portfolio-yellow?style=for-the-badge)](https://vishal-vibecode.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-yellow?style=for-the-badge)](https://vishalaakash.vercel.app/)
 [![Resume](https://img.shields.io/badge/-Resume-green?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/1UOlwNoEPBZ9-0eOFAzmfsSWqFst1oP6R/view)
 [![Mail](https://img.shields.io/badge/-Say%20Hi!-black?style=for-the-badge&logo=gmail)](mailto:dev.vishalaakash@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vishal-aakash/)
-[![Twitter](https://img.shields.io/badge/-Twitter-black?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/VishalAakash18)
+[![Twitter](https://img.shields.io/badge/-Twitter-black?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/0xVishal_)
 
 
 ## 🔗 Github Analysis 
-![ Github Stats Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vishalmet&theme=radical&hide_border=true) <br/> <br/> 
+![ Github Stats Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=oxvishall&theme=radical&hide_border=true) <br/> <br/> 
 <p>
-<a href="https://github.com/vishalmet">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=vishalmet&show_icons=true&theme=blue-green&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=vishalmet&layout=compact&langs_count=8&theme=blue-green"/>
+<a href="https://github.com/oxvishall">
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=oxvishall&show_icons=true&theme=blue-green&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=oxvishall&layout=compact&langs_count=8&theme=blue-green"/>
 
 
 </a>
 </p>
 <br/>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vishalmet&" alt="vishalmet" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=oxvishall&" alt="oxvishall" /></p>
 ## 🛠 Languages and Tools:
 
 <p align="center">
