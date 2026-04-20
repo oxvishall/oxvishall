@@ -9,24 +9,17 @@
 <p align="center">A seasoned front-end developer proficient in ReactJS (Vite), NextJS, and Tailwind CSS, I specialize in building robust and user-friendly web applications. My expertise extends to web3 integrations, and I am currently contributing to the decentralized web as a Developer at <a href="https://github.com/kanalabs">@kanalabs</a>.
 </p>
 
-<br/>
-
-## 🔗 Github Trophies
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=oxvishall&theme=darkhub">
-</p>
-
 <br />
 
-## 🔗 Know more about me 
-[![Portfolio](https://img.shields.io/badge/Portfolio-yellow?style=for-the-badge)](https://vishalaakash.vercel.app/)
+## Know more about me 
+[![Portfolio](https://img.shields.io/badge/Portfolio-yellow?style=for-the-badge)](https://oxvishall.vercel.app/)
 [![Resume](https://img.shields.io/badge/-Resume-green?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/1UOlwNoEPBZ9-0eOFAzmfsSWqFst1oP6R/view)
 [![Mail](https://img.shields.io/badge/-Say%20Hi!-black?style=for-the-badge&logo=gmail)](mailto:dev.vishalaakash@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vishal-aakash/)
-[![Twitter](https://img.shields.io/badge/-Twitter-black?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/0xVishal_)
+[![Twitter](https://img.shields.io/badge/-Twitter-black?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/oxvishall)
 
 
-## 🔗 Github Analysis 
+## Github Analysis 
 ![ Github Stats Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=oxvishall&theme=radical&hide_border=true) <br/> <br/> 
 <p>
 <a href="https://github.com/oxvishall">
