@@ -10,9 +10,7 @@
 **Front-End Developer · Web3 Enthusiast · Open Source Contributor**
 
 <p align="center">
-  A seasoned front-end developer proficient in <strong>ReactJS (Vite)</strong>, <strong>NextJS</strong>, and <strong>Tailwind CSS</strong>,<br/>
-  specializing in building robust and user-friendly web applications.<br/>
-  Currently contributing to the decentralized web as a Developer at <a href="https://github.com/kanalabs">@kanalabs</a>.
+Full-stack developer based in Chennai, India — specializing in performant MERN apps and Web3 interfaces. I translate complex blockchain protocols into intuitive, pixel-perfect experiences. Currently at <a href="https://github.com/kanalabs">@kanalabs</a>.
 </p>
 
 <br/>
