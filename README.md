@@ -17,11 +17,11 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=white)](https://oxvishall.vercel.app/)
-[![Resume](https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/1UOlwNoEPBZ9-0eOFAzmfsSWqFst1oP6R/view)
-[![Gmail](https://img.shields.io/badge/Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev.vishalaakash@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishal-aakash/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/oxvishall)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23F5A800.svg?style=for-the-badge&logo=firefox&logoColor=black)](https://oxvishall.vercel.app/)
+[![Resume](https://img.shields.io/badge/Resume-%23F5A800.svg?style=for-the-badge&logo=google-drive&logoColor=black)](https://drive.google.com/file/d/1UOlwNoEPBZ9-0eOFAzmfsSWqFst1oP6R/view)
+[![Gmail](https://img.shields.io/badge/Say%20Hi-%23F5A800.svg?style=for-the-badge&logo=gmail&logoColor=black)](mailto:dev.vishalaakash@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%23F5A800.svg?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/vishal-aakash/)
+[![Twitter](https://img.shields.io/badge/Twitter-%23F5A800.svg?style=for-the-badge&logo=twitter&logoColor=black)](https://twitter.com/oxvishall)
 
 </div>
 
@@ -31,17 +31,17 @@
 
 <div align="center">
 
-![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=oxvishall&theme=github_dark&hide_border=true)
+![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=oxvishall&theme=solarized_dark&hide_border=true)
 
 <br/>
 
-<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=oxvishall&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true"/>
+<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=oxvishall&show_icons=true&theme=solarized-dark&include_all_commits=true&count_private=true&hide_border=true&icon_color=F5A800&title_color=F5A800"/>
 &nbsp;
-<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=oxvishall&layout=compact&langs_count=8&theme=github_dark&hide_border=true"/>
+<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=oxvishall&layout=compact&langs_count=8&theme=solarized-dark&hide_border=true&title_color=F5A800"/>
 
 <br/>
 
-![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=oxvishall&theme=github-dark-blue&hide_border=true)
+![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=oxvishall&theme=solarized-dark&hide_border=true&ring=F5A800&fire=F5A800&currStreakLabel=F5A800)
 
 </div>
 
@@ -50,58 +50,63 @@
 ## 🛠️ Languages & Tools
 
 ### Frontend
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-%23F5A800.svg?style=flat-square&logo=typescript&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23F5A800.svg?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-%23F5A800.svg?style=flat-square&logo=html5&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-%23F5A800.svg?style=flat-square&logo=css3&logoColor=black)
 
 ### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js&logoColor=white)
-![Remix](https://img.shields.io/badge/Remix-%23000.svg?style=flat-square&logo=remix&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-%23593d88.svg?style=flat-square&logo=redux&logoColor=white)
-![React Query](https://img.shields.io/badge/React%20Query-FF4154?style=flat-square&logo=react%20query&logoColor=white)
-![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=flat-square&logo=reacthookform&logoColor=white)
-![React Router](https://img.shields.io/badge/React%20Router-CA4245?style=flat-square&logo=react-router&logoColor=white)
-![Chakra UI](https://img.shields.io/badge/Chakra-%234ED1C5.svg?style=flat-square&logo=chakraui&logoColor=white)
-![Radix UI](https://img.shields.io/badge/Radix%20UI-161618.svg?style=flat-square&logo=radix-ui&logoColor=white)
-![DaisyUI](https://img.shields.io/badge/DaisyUI-5A0EF8?style=flat-square&logo=daisyui&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-black?style=flat-square&logo=three.js&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white)
-![Chart.js](https://img.shields.io/badge/Chart.js-F5788D.svg?style=flat-square&logo=chart.js&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-%230769AD.svg?style=flat-square&logo=jquery&logoColor=white)
+![React](https://img.shields.io/badge/React-%23F5A800.svg?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-%23F5A800.svg?style=flat-square&logo=next.js&logoColor=black)
+![Remix](https://img.shields.io/badge/Remix-%23F5A800.svg?style=flat-square&logo=remix&logoColor=black)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-%23F5A800.svg?style=flat-square&logo=tailwind-css&logoColor=black)
+![Redux](https://img.shields.io/badge/Redux-%23F5A800.svg?style=flat-square&logo=redux&logoColor=black)
+![React Query](https://img.shields.io/badge/React%20Query-%23F5A800.svg?style=flat-square&logo=reactquery&logoColor=black)
+![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23F5A800.svg?style=flat-square&logo=reacthookform&logoColor=black)
+![React Router](https://img.shields.io/badge/React%20Router-%23F5A800.svg?style=flat-square&logo=react-router&logoColor=black)
+![Framer Motion](https://img.shields.io/badge/Framer%20Motion-%23F5A800.svg?style=flat-square&logo=framer&logoColor=black)
+![Three.js](https://img.shields.io/badge/Three.js-%23F5A800.svg?style=flat-square&logo=threedotjs&logoColor=black)
+![GSAP](https://img.shields.io/badge/GSAP-%23F5A800.svg?style=flat-square&logo=greensock&logoColor=black)
+![Chakra UI](https://img.shields.io/badge/Chakra-%23F5A800.svg?style=flat-square&logo=chakraui&logoColor=black)
+![Radix UI](https://img.shields.io/badge/Radix%20UI-%23F5A800.svg?style=flat-square&logo=radixui&logoColor=black)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-%23F5A800.svg?style=flat-square&logo=shadcnui&logoColor=black)
+![DaisyUI](https://img.shields.io/badge/DaisyUI-%23F5A800.svg?style=flat-square&logo=daisyui&logoColor=black)
+![Chart.js](https://img.shields.io/badge/Chart.js-%23F5A800.svg?style=flat-square&logo=chartdotjs&logoColor=black)
 
 ### Backend & Runtime
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=flat-square&logo=express&logoColor=%2361DAFB)
-![NestJS](https://img.shields.io/badge/NestJS-%23E0234E.svg?style=flat-square&logo=nestjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-%23F5A800.svg?style=flat-square&logo=nodedotjs&logoColor=black)
+![Express.js](https://img.shields.io/badge/Express.js-%23F5A800.svg?style=flat-square&logo=express&logoColor=black)
+![NestJS](https://img.shields.io/badge/NestJS-%23F5A800.svg?style=flat-square&logo=nestjs&logoColor=black)
 
 ### Web3 & Blockchain
-![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=flat-square&logo=solidity&logoColor=white)
-![Web3.js](https://img.shields.io/badge/Web3.js-F16822?style=flat-square&logo=web3.js&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-%23F5A800.svg?style=flat-square&logo=solidity&logoColor=black)
+![Web3.js](https://img.shields.io/badge/Web3.js-%23F5A800.svg?style=flat-square&logo=web3dotjs&logoColor=black)
+![Ethers.js](https://img.shields.io/badge/Ethers.js-%23F5A800.svg?style=flat-square&logo=ethereum&logoColor=black)
+![Aptos](https://img.shields.io/badge/Aptos-%23F5A800.svg?style=flat-square&logo=aptos&logoColor=black)
+![Move](https://img.shields.io/badge/Move-%23F5A800.svg?style=flat-square&logo=rust&logoColor=black)
 
-### Database & Backend-as-a-Service
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-%23039BE5.svg?style=flat-square&logo=firebase)
-![JWT](https://img.shields.io/badge/JWT-black?style=flat-square&logo=JSON%20web%20tokens)
+### Database & BaaS
+![MongoDB](https://img.shields.io/badge/MongoDB-%23F5A800.svg?style=flat-square&logo=mongodb&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-%23F5A800.svg?style=flat-square&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-%23F5A800.svg?style=flat-square&logo=supabase&logoColor=black)
+![JWT](https://img.shields.io/badge/JWT-%23F5A800.svg?style=flat-square&logo=jsonwebtokens&logoColor=black)
 
 ### DevOps & Deployment
-![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=flat-square&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-%23000000.svg?style=flat-square&logo=netlify&logoColor=#00C7B7)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=flat-square&logo=digitalOcean&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-%23F5A800.svg?style=flat-square&logo=vercel&logoColor=black)
+![Netlify](https://img.shields.io/badge/Netlify-%23F5A800.svg?style=flat-square&logo=netlify&logoColor=black)
+![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%23F5A800.svg?style=flat-square&logo=digitalocean&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-%23F5A800.svg?style=flat-square&logo=githubactions&logoColor=black)
 
 ### Tooling & Build
-![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=flat-square&logo=vite&logoColor=white)
-![Webpack](https://img.shields.io/badge/Webpack-%238DD6F9.svg?style=flat-square&logo=webpack&logoColor=black)
-![Expo](https://img.shields.io/badge/Expo-1C1E24?style=flat-square&logo=expo&logoColor=#D04A37)
-![pnpm](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=flat-square&logo=pnpm&logoColor=f69220)
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat-square&logo=npm&logoColor=white)
-![Nodemon](https://img.shields.io/badge/Nodemon-%23323330.svg?style=flat-square&logo=nodemon&logoColor=%BBDEAD)
+![Vite](https://img.shields.io/badge/Vite-%23F5A800.svg?style=flat-square&logo=vite&logoColor=black)
+![Webpack](https://img.shields.io/badge/Webpack-%23F5A800.svg?style=flat-square&logo=webpack&logoColor=black)
+![Turbopack](https://img.shields.io/badge/Turbopack-%23F5A800.svg?style=flat-square&logo=vercel&logoColor=black)
+![pnpm](https://img.shields.io/badge/pnpm-%23F5A800.svg?style=flat-square&logo=pnpm&logoColor=black)
+![Expo](https://img.shields.io/badge/Expo-%23F5A800.svg?style=flat-square&logo=expo&logoColor=black)
 
 ### Design
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=flat-square&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-%23F5A800.svg?style=flat-square&logo=figma&logoColor=black)
+![Canva](https://img.shields.io/badge/Canva-%23F5A800.svg?style=flat-square&logo=canva&logoColor=black)
 
 ---
 
@@ -109,12 +114,14 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 </div>
 
 ---
 
 <div align="center">
+  <img src="https://komarev.com/ghpvc/?username=oxvishall&style=flat-square&color=F5A800&label=profile+views" alt="profile views" />
+  <br/><br/>
   <sub>Thanks for stopping by! Let's build something great together 🚀</sub>
 </div>
